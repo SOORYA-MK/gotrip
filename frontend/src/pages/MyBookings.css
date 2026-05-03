@@ -1,0 +1,62 @@
+.bookings-page { padding: 2.5rem 0 5rem; min-height: 100vh; }
+.bookings-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem; }
+.page-title { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--text-primary); }
+.page-subtitle { color: var(--text-muted); font-size: .9rem; margin-top: .3rem; }
+.btn-new-trip { background: linear-gradient(135deg, var(--accent), var(--accent-dim)); color: #fff; border: none; padding: .7rem 1.4rem; border-radius: 10px; font-weight: 700; cursor: pointer; font-family: 'Syne', sans-serif; }
+
+.filter-tabs { display: flex; gap: .5rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.filter-tab { background: var(--bg-card); border: 1px solid var(--border); color: var(--text-secondary); padding: .45rem 1rem; border-radius: 20px; cursor: pointer; font-size: .85rem; transition: all .2s; }
+.filter-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+
+.bookings-list { display: flex; flex-direction: column; gap: 1.2rem; }
+
+.booking-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden; transition: border-color .2s;
+}
+.booking-card:hover { border-color: var(--border-strong); }
+
+.booking-card-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 1.5rem; border-bottom: 1px solid var(--border);
+}
+.booking-type-badge { font-size: .85rem; font-weight: 600; color: var(--text-secondary); text-transform: capitalize; }
+.booking-status { padding: .25rem .8rem; border-radius: 20px; font-size: .78rem; font-weight: 700; }
+
+.booking-card-body { padding: 1.5rem; }
+
+.booking-route { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.route-point { flex: 1; }
+.route-point.right { text-align: right; }
+.route-time { display: block; font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--text-primary); }
+.route-city { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .2rem; }
+.route-connector { flex: 2; display: flex; align-items: center; gap: .4rem; }
+.connector-line { flex: 1; height: 1px; border-bottom: 1px dashed var(--border-strong); }
+.connector-icon { font-size: 1.3rem; }
+
+.booking-info-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+@media (max-width: 600px) { .booking-info-grid { grid-template-columns: 1fr 1fr; } }
+.booking-info-item span { display: block; font-size: .75rem; color: var(--text-muted); margin-bottom: .2rem; }
+.booking-info-item strong { font-size: .9rem; color: var(--text-primary); }
+.amount-val { color: var(--emerald) !important; }
+
+.booking-card-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 1.5rem; border-top: 1px solid var(--border);
+  flex-wrap: wrap; gap: .8rem;
+}
+.booking-operator { font-size: .82rem; color: var(--text-muted); }
+.booking-actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+
+.btn-pay-now { background: var(--emerald); color: #fff; border: none; padding: .45rem 1rem; border-radius: 8px; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.btn-view { background: var(--bg-elevated); border: 1px solid var(--border); color: var(--text-secondary); padding: .45rem 1rem; border-radius: 8px; font-size: .85rem; cursor: pointer; transition: border-color .2s, color .2s; }
+.btn-view:hover { border-color: var(--accent); color: var(--accent-bright); }
+.btn-cancel { background: transparent; border: 1px solid rgba(244,63,94,.3); color: var(--rose); padding: .45rem 1rem; border-radius: 8px; font-size: .85rem; cursor: pointer; transition: background .2s; }
+.btn-cancel:hover:not(:disabled) { background: rgba(244,63,94,.1); }
+.btn-cancel:disabled { opacity: .5; cursor: not-allowed; }
+
+.empty-bookings { text-align: center; padding: 6rem 2rem; }
+.empty-icon { font-size: 4rem; margin-bottom: 1rem; }
+.empty-bookings h2 { font-family: 'Syne', sans-serif; font-size: 1.5rem; margin-bottom: .5rem; }
+.empty-bookings p { color: var(--text-muted); margin-bottom: 1.5rem; }
+.btn-explore { background: linear-gradient(135deg, var(--accent), var(--accent-dim)); color: #fff; border: none; padding: .8rem 2rem; border-radius: 10px; font-weight: 700; cursor: pointer; }

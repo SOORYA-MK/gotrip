@@ -1,0 +1,81 @@
+.success-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 1rem; }
+.success-container { position: relative; max-width: 600px; width: 100%; }
+
+/* Confetti */
+.confetti-area { position: absolute; inset: 0; pointer-events: none; overflow: hidden; border-radius: 24px; }
+.confetti-dot {
+  position: absolute; width: 8px; height: 8px; border-radius: 2px;
+  top: calc(var(--i) * 5%);
+  left: calc(var(--i) * 5.2%);
+  background: hsl(calc(var(--i) * 20), 70%, 60%);
+  animation: fall 4s ease-in calc(var(--i) * 0.2s) infinite;
+  opacity: 0;
+}
+@keyframes fall {
+  0% { opacity: 1; transform: translateY(-20px) rotate(0deg); }
+  100% { opacity: 0; transform: translateY(400px) rotate(720deg); }
+}
+
+.success-card {
+  background: var(--bg-card); border: 1px solid var(--border-strong);
+  border-radius: 24px; padding: 3rem 2.5rem; text-align: center;
+  position: relative; z-index: 1;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5);
+}
+
+/* Checkmark */
+.success-checkmark {
+  width: 80px; height: 80px; margin: 0 auto 1.5rem;
+}
+.success-checkmark svg {
+  width: 100%; height: 100%;
+}
+.success-checkmark circle {
+  stroke: var(--emerald); stroke-width: 2;
+  stroke-dasharray: 166; stroke-dashoffset: 166;
+  animation: stroke-circle .6s cubic-bezier(.65,.05,.35,.95) forwards;
+}
+.success-checkmark path {
+  stroke: var(--emerald); stroke-width: 2.5;
+  stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 48; stroke-dashoffset: 48;
+  animation: stroke-check .4s cubic-bezier(.65,.05,.35,.95) .6s forwards;
+}
+@keyframes stroke-circle { to { stroke-dashoffset: 0; } }
+@keyframes stroke-check { to { stroke-dashoffset: 0; } }
+
+.success-title { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--text-primary); margin-bottom: .5rem; }
+.success-subtitle { color: var(--text-secondary); font-size: 1rem; margin-bottom: 2rem; }
+
+/* Ticket */
+.booking-ticket {
+  background: var(--bg-base); border: 1px dashed var(--border-strong);
+  border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: left;
+}
+.ticket-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.2rem; flex-wrap: wrap; gap: .5rem; }
+.ticket-ref { font-size: .9rem; color: var(--text-secondary); }
+.ticket-ref strong { color: var(--accent-bright); }
+.ticket-status { background: rgba(16,185,129,.15); border: 1px solid rgba(16,185,129,.3); color: var(--emerald); padding: .25rem .8rem; border-radius: 20px; font-size: .8rem; font-weight: 600; }
+
+.ticket-route { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.ticket-city { text-align: center; flex: 1; }
+.ticket-time { display: block; font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--text-primary); }
+.ticket-city-name { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .2rem; }
+.ticket-center { flex: 1; display: flex; align-items: center; gap: .3rem; }
+.ticket-line { flex: 1; height: 1px; border-bottom: 1px dashed var(--border-strong); }
+.ticket-type { font-size: 1.5rem; }
+
+.ticket-details { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.ticket-detail-item span { display: block; font-size: .75rem; color: var(--text-muted); }
+.ticket-detail-item strong { font-size: .9rem; color: var(--text-primary); }
+.paid-amount { color: var(--emerald) !important; font-family: 'Syne', sans-serif; font-size: 1.1rem !important; }
+.ticket-placeholder p { font-size: .9rem; color: var(--text-secondary); margin-bottom: .5rem; }
+.ticket-placeholder strong { color: var(--text-primary); }
+
+.success-note { background: rgba(59,130,246,.08); border: 1px solid rgba(59,130,246,.2); border-radius: 10px; padding: .9rem 1rem; font-size: .85rem; color: var(--text-secondary); margin-bottom: 1.5rem; }
+
+.success-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-dim)); color: #fff; border: none; padding: .8rem 1.8rem; border-radius: 10px; font-size: .95rem; font-weight: 700; cursor: pointer; transition: transform .2s; font-family: 'Syne', sans-serif; }
+.btn-primary:hover { transform: translateY(-2px); }
+.btn-secondary { background: transparent; color: var(--text-secondary); border: 1px solid var(--border); padding: .8rem 1.8rem; border-radius: 10px; font-size: .95rem; cursor: pointer; transition: border-color .2s, color .2s; font-family: 'DM Sans', sans-serif; }
+.btn-secondary:hover { border-color: var(--accent); color: var(--accent-bright); }
